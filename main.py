@@ -4,7 +4,7 @@ import mysql.connector
 db = mysql.connector.connect(
     host="localhost",
     user="root",
-    password="S@ndy107",
+    password="1234",
     database="event_db"
 )
 
